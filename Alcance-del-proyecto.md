@@ -32,7 +32,8 @@ En este contenedor el cliente deberá escoger un área de una lista desplegable 
 **F4 Parametrización de Tipo de Servicio**
 En este contenedor el cliente deberá escoger un tipo de servicio de una lista desplegable que muestra el sistema, trayéndola de la base de datos según los parámetros de sucursal y de área previamente seleccionadas.
 
-Reglas de Negocio
+**Reglas de Negocio**
+
 Las reglas de negocio que debe cumplir el software serán las siguientes:
 •	Los turnos reservados por otros usuarios no serán visibles para el cliente que actualmente realiza la reserva.
 •	Si dos usuarios están reservando el mismo turno, se dará prioridad a quien realice la reserva primero (verificación contra base de datos).
